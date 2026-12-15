@@ -1,3 +1,37 @@
+# Accepted conference papers, 2027
+- id: sheng2027tscs
+  image: /assets/img/publications/sheng2027aaai.png
+  title: "Learning Zero-Shot Coordination via a Scalable Two-Stage Coordination Shaping Framework"
+  authors:
+    - name: "Wei Sheng"
+    - name: "Rohan Paleja"
+      me: true
+  venue_short: "AAAI"
+  venue_full: "AAAI Conference on Artificial Intelligence (AAAI), 2027."
+  year: 2027
+  bibtex: |
+    @inproceedings{sheng2027tscs,
+      title = {Learning Zero-Shot Coordination via a Scalable Two-Stage Coordination Shaping Framework},
+      author = {Sheng, Wei and Paleja, Rohan},
+      booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
+      year = {2027},
+      url = {https://arxiv.org/pdf/2605.15400}
+    }
+  badge_class: "light-blue darken-1"
+  badge_url: "https://aaai.org/"
+  links:
+    - name: "Abstract"
+      url: "#sheng2027tscs-abstract"
+    - name: "PDF"
+      url: "https://arxiv.org/pdf/2605.15400"
+    - name: "Code"
+      url: "https://github.com/SCALE-Robotics-Lab-Purdue/TSCS"
+  abstract: |
+    As machines advance from isolated tools to interactive collaborators, zero-shot coordination (ZSC) has emerged as a key paradigm for alleviating the human-data acquisition burden in data-driven human–machine teaming (HMT). However, existing ZSC approaches remain largely confined to dyadic settings, failing to account for the compounding learning signals sparsity as team size grows. To address this gap, we propose Two-Stage Coordination Shaping (TSCS), a framework that uses influence-based rewards to induce diverse, cooperative patterns and subsequently guides best-response learning across heterogeneous teammate coordination modes. We evaluate TSCS on Overcooked-AI in two- and three-agent settings, accompanied by component-wise ablations that isolate the contribution of shaping at each stage. We further conduct, to our knowledge, the first 30-participant Overcooked-AI HMT study involving two-human–one-AI teams, complemented by evaluations with simulated partners and synthetic partner-style variation. Across these settings, TSCS improves team performance against competing baselines, indicating that scalable ZSC benefits from augmenting partner-diversity coverage with coordination shaping signals under sparse rewards.
+  topics: ["Human-Machine Teaming", "Multi-Agent Reinforcement Learning"]
+  selected: true
+  equal_contribution: false
+
 # Item 0
 - id: chang2025thri
   image: /assets/img/publications/chang2025thri.png # REPLACE with actual image path
